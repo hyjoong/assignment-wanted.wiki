@@ -171,4 +171,13 @@ Response
 }
 ``` 
 
+GET /auth/me
+
+```
+{
+   token,
+   username
+}
+```
+
 
