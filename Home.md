@@ -2,6 +2,21 @@
 
 <hr>
 
+### 로그인 
+
+Auth
+```
+{
+  name: string,
+  password: string,
+ 
+}
+```
+
+
+
+
+
 ### API 목록
 - GET /boards
 - GET /board/:id
