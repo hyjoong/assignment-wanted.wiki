@@ -132,6 +132,7 @@ Auth
  
 }
 
+```
 
 ### 회원가입
 
@@ -147,6 +148,7 @@ Request
 ```
 
 Response
+```
 {
    token,
    username
@@ -164,10 +166,12 @@ Request
    
 }
 
+```
 Response
+```
 {
   token,
-   name
+  name
 }
 ``` 
 
