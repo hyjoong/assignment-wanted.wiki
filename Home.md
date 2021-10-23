@@ -4,15 +4,19 @@
 
 
 ### API 목록
+
+#### Board
 - GET /boards
 - GET /board/:id
 - GET /board/name
-
-- POST //boards
-
+- POST /boards
 - PUT /boards/:id
-
 - DELETE /boards/:id
+
+#### Auth
+- GET /auth/me
+- POST /auth/signup
+- POST /auth/login
 
 
 
