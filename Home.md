@@ -18,22 +18,10 @@
 - POST /auth/signup
 - POST /auth/login
 
-
-
-
-#### Board
-
-```
-{
-    id: string      //  게시글의 고유한 id
-    text: string    //  게시글의 내용
-    name: string //  유저 이름
-}
-```
+ <br>
 
 ## 1.1 글 조회 GET (Response 200)
 
-<hr>
 
 #### 1.1-1전체 글 조회
 
@@ -67,13 +55,17 @@ Response
 
 ```
 {
-    [board,board...]
+    id,
+    text,
+    createdAt,
+    userId,
+    name
 }
 ```
 
 ## 1.2 글 작성
 
-<hr>
+
 
 #### Method - POST (Response 201)
 
@@ -92,7 +84,11 @@ Response
 
 ```
 {
-  board
+    id
+    text
+    createdAt
+    userId
+    name
 }
 ```
 
@@ -117,7 +113,11 @@ Response
 
 ```
 {
-    board
+    id,
+    text,
+    createdAt,
+    userId,
+    name
 }
 ```
 
@@ -147,6 +147,7 @@ Request
 ```
 {
    name, 
+   email,
    password
 }
 ```
