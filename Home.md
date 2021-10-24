@@ -130,8 +130,8 @@ Response
 Auth
 ```
 {
-  name: string,
-  password: string,
+  name,
+  password
  
 }
 
